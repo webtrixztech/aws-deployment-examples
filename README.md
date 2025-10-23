@@ -1,59 +1,93 @@
-# ☁️ AWS_Deployment_Guide
+# ☁️ AWS_Cloud_Master
 
-This repository contains hands-on examples, projects, and tutorials for deploying full-stack applications on **AWS**.  
-It covers cloud services, CI/CD pipelines, serverless architecture, and best practices for production-ready deployments.
+A comprehensive repository to learn **AWS Cloud Computing** from fundamentals to advanced architecture and DevOps practices.  
+Includes hands-on guides, examples, and best practices for real-world cloud solutions.
 
 ---
 
 ## 🎯 Goal
-To master **AWS services** and deployment strategies for backend (Node.js) and frontend (React/Next.js) applications.  
-Learn to configure scalable, secure, and cost-effective cloud infrastructure while integrating DevOps practices.
+To master **Amazon Web Services (AWS)** and cloud computing concepts for deploying, securing, and monitoring scalable applications.  
+Covers compute, storage, networking, serverless, containers, DevOps pipelines, security, and cost optimization.
 
 ---
 
 ## 📚 Topics Covered
 
-### 1. 🌐 Compute
-- **EC2**: Launch, configure, and secure virtual servers  
-- **Elastic Beanstalk**: Automatic deployment & scaling  
-- **Lambda**: Serverless functions for APIs & triggers  
+### 1. 🌥️ Cloud Computing & AWS Basics
+- What is Cloud Computing and AWS?  
+- AWS Global Infrastructure Overview  
+- AWS Free Tier  
+- Regions and Availability Zones  
 
-### 2. 🗄️ Storage
-- **S3**: Static website hosting, file storage, versioning, and access policies  
-- **EFS**: Shared file systems  
-- **Glacier**: Backup and archival solutions  
+### 2. 🔐 Identity & Access Management
+- IAM Basics: Users, Groups, Roles  
+- IAM Policies & Best Practices  
+- AWS Organizations & Control Tower  
 
-### 3. 🛡️ Security & Access
-- **IAM**: Users, groups, roles, and policies  
-- **Secrets Manager**: Manage API keys and credentials  
-- **Security Groups & NACLs**: Control inbound/outbound traffic  
+### 3. 🖥️ Compute Services
+- EC2: Launching & Managing Instances  
+- Instance Types, Pricing, and Best Practices  
+- Elastic Load Balancing (ELB)  
+- Auto Scaling Groups  
+- AWS Lambda & Serverless Fundamentals  
+- Elastic Beanstalk  
 
-### 4. 🗄️ Databases
-- **RDS**: Relational database deployment (PostgreSQL/MySQL)  
-- **DynamoDB**: Serverless NoSQL database  
-- **Aurora**: High-performance managed database  
+### 4. 🗄️ Storage Services
+- S3: Buckets, Objects, Storage Classes  
+- EBS: Volumes & Snapshots  
+- EFS: Elastic File System  
+- Storage Gateway  
+- Glacier & Archival Storage  
 
-### 5. 🌍 Networking
-- **VPC**: Configure private and public subnets  
-- **Route 53**: Domain registration and DNS management  
-- **Elastic Load Balancer (ELB)**: Distribute traffic across servers  
+### 5. 🌐 Networking & Content Delivery
+- VPC: Subnets, Route Tables, Gateways  
+- Security Groups vs NACLs  
+- Elastic IPs  
+- AWS Direct Connect  
+- CloudFront CDN  
+- Route 53 DNS Services  
 
-### 6. ⚡ CI/CD & DevOps
-- **CodePipeline & CodeBuild**: Automated deployment pipelines  
-- **GitHub Actions + AWS Integration**: Continuous deployment  
-- **Monitoring**: CloudWatch for logs and metrics  
+### 6. 🛠️ Infrastructure as Code & Deployment
+- CloudFormation Basics  
+- AWS CLI & SDK  
+- Deployment Strategies: Blue/Green, Rolling  
+- AWS CodePipeline, CodeBuild, CodeDeploy  
+- Serverless Architecture Patterns  
 
-### 7. 🪄 Serverless & APIs
-- **API Gateway**: Create REST and WebSocket APIs  
-- **Lambda + DynamoDB**: Build serverless applications  
-- **Step Functions**: Orchestrate serverless workflows  
+### 7. 🛡️ Security & Monitoring
+- AWS KMS (Key Management Service)  
+- CloudTrail Auditing  
+- AWS Config  
+- AWS Shield & WAF  
+- GuardDuty  
+- CloudWatch Metrics & Alarms  
+- AWS X-Ray  
+- AWS Trusted Advisor  
 
-### 8. 🔧 Tools & SDKs
-- **AWS CLI**: Command-line management  
-- **AWS SDK for JavaScript**: Node.js integration  
-- **Terraform / CloudFormation**: Infrastructure as Code (optional)  
+### 8. 💰 Cost Management
+- Cost Explorer  
+- AWS Budgets  
+
+### 9. 🐳 Containers & Hybrid Cloud
+- Containers with ECS & EKS  
+- Fargate  
+- Hybrid Cloud with Outposts  
+- Cross-Region Replication  
 
 ---
 
-## 📂 Folder Structure
+## 🧾 Folder Structure
 
+```bash
+AWS_Cloud_Master/
+│
+├── Basics/
+├── IAM/
+├── Compute/
+├── Storage/
+├── Networking/
+├── DevOps_Pipeline/
+├── Security_Monitoring/
+├── Cost_Management/
+├── Containers_Hybrid/
+└── README.md
